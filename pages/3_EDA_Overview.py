@@ -9,7 +9,7 @@ st.write(
 )
 
 st.image(
-    "eda_overview.png",
+    "assets/eda_overview.png",
     caption=(
         "Left: Average ticket price vs. days left until departure. Right: Top"
         " 15 airlines by average ticket price."

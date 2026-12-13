@@ -10,7 +10,7 @@ st.write(
 
 st.subheader("1. Global Feature Importance (SHAP Beeswarm Summary)")
 st.image(
-    "shap_summary.png",
+    "asset/shap_summary.png",
     caption=(
         "Red/pink dots indicate higher feature values; blue dots indicate lower"
         " values. Categorical features (airline, cities) appear in grey."
@@ -22,7 +22,7 @@ st.divider()
 
 st.subheader("2. Booking Lead Time Effect (`days_left` Dependence Plot)")
 st.image(
-    "shap_dependence_days_left.png",
+    "assets/shap_dependence_days_left.png",
     caption=(
         "Shows how the number of days left until departure shifts the predicted"
         " fare above or below the baseline."

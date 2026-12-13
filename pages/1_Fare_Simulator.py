@@ -11,7 +11,7 @@ st.set_page_config(page_title="Fare Simulator & Local XAI", layout="wide")
 
 @st.cache_resource
 def load_artifacts():
-    data = joblib.load("flight_model.joblib")
+    data = joblib.load("models/flight_model.joblib")
     explainer = shap.TreeExplainer(data["model"])
     return data, explainer
 
